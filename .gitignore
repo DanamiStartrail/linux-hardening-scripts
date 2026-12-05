@@ -1,0 +1,21 @@
+# SSH Keys, Certificates & Secrets (Wajib diabaikan)
+*.pem
+*.key
+*.pub
+*.crt
+id_rsa*
+id_ed25519*
+.env
+.env.*
+
+# Private Server Inventories & Logs
+hosts.ini
+inventory.yml
+*.log
+*.bak
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
